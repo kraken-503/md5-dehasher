@@ -15,9 +15,6 @@ A rainbow table contains chains of alternating plaintext passwords and their has
 When an attacker obtains a hashed password, they try to find it in the rainbow table by applying reduction functions and hashing steps to simulate the chains.
 If the hash matches an endpoint in the table, the attacker regenerates the chain from the start to find the exact plaintext password.
 
-
-
-
 __Example__
 
 Imagine a rainbow table for passwords of length 6 using MD5 hashes. 
