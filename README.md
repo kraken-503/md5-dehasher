@@ -2,13 +2,11 @@
   <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnQ2NXl6Mm9lY3h3ZXdseDhyc3M1MG1kMThndGhzdmoxdTJ2YmdtaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/jdPMeyv9rn0hZHh8n9/giphy.gif" width="100"/>
 </div>
 
-
 __Rainbow Table__
 
 A rainbow table is a precomputed table used to reverse cryptographic hash functions, primarily to crack password hashes stored in databases.
 Instead of trying every possible password guess in real time (brute force), attackers generate these tables in advance by computing chains of hashes and corresponding plaintexts. 
 This allows them to quickly look up a hash and find its original password more efficiently.
-
 
 __How Rainbow Tables Work__
 
