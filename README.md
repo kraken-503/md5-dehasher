@@ -14,6 +14,7 @@ Passwords are usually stored as hashes, which are fixed-length strings generated
 A rainbow table contains chains of alternating plaintext passwords and their hash values. Only the start and end points of these chains are stored, saving space.
 When an attacker obtains a hashed password, they try to find it in the rainbow table by applying reduction functions and hashing steps to simulate the chains.
 If the hash matches an endpoint in the table, the attacker regenerates the chain from the start to find the exact plaintext password.
+<br><br>
 
 __Example__
 
@@ -25,12 +26,10 @@ The table might include entries like:
 | `123456`          |e10adc3949ba59abbe56e057f20f883e (MD5) | 
 
 If an attacker gets a hash 5f4dcc3b5aa765d61d8327deb882cf99 from a stolen database, they look it up in the rainbow table endpoints. Finding it, they regenerate the chain starting from password to confirm the original plaintext.
+<br><br>
 
 
-
-__Important__
-
-1: You need to extract the *common-hashes.txt.gz* file before running the python script.
-
+>[!IMPORTANT]
+>1: You need to extract the *common-hashes.txt.gz* file before running the python script.<br>
 2: Every hash in the world will not work here as it is not a bruteforce script, it just looks the Rainbow
 Table to find a match.
